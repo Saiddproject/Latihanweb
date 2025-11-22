@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galeri | Universitas Pelita Bangsa</title>
+    <meta name="description" content="Galeri foto Universitas Pelita Bangsa menampilkan kegiatan kampus, fasilitas, dan momen penting.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery-style.css">
+</head>
+
+<body>
+     <header>
+    <div id="brand" style="display:flex;align-items:center;gap:12px;">
+      <!-- Tambahan: Logo di sebelah kiri -->
+      <img src="image/OIP-removebg-preview.png" alt="Logo Universitas Pelita Bangsa" style="width:50px;height:auto;">
+      <h1 style="margin:0;">Universitas Pelita Bangsa</h1>
+      <small>Enterpreneur University</small>
+    </div>
+  </header>
+
+    <nav>
+        <ul>
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="Galeri.html" class="active">Galeri</a></li>
+            <li><a href="Jadwal perkulihan.html">Jadwal Perkuliahan</a></li>
+            <li><a href="absensi.html">Absensi</a></li>
+            <li><a href="pembayaran.html">Pembayaran</a></li>
+            <li><a href="Kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-title-section">
+        <h2>Galeri Universitas Pelita Bangsa</h2>
+    </section>
+
+    <section class="gallery-container">
+        <div class="gallery">
+            <figure class="gallery-item">
+                <img src="image/gedung.jpg" alt="Gedung Kampus UPB" onclick="openModal(this)">
+                <figcaption>Gedung Utama Kampus</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="image/perpustakaan.jpg" alt="Perpustakaan" onclick="openModal(this)">
+                <figcaption>Perpustakaan</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="image/prestasi.jpg" alt="Prestasi Mahasiswa" onclick="openModal(this)">
+                <figcaption>Prestasi Mahasiswa</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="image/seminar.jpg" alt="Seminar Online" onclick="openModal(this)">
+                <figcaption>Seminar Online</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="image/wisuda.jpg" alt="Wisuda UPB" onclick="openModal(this)">
+                <figcaption>Momen Wisuda</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="image/kegiatan.jpg" alt="Kegiatan Mahasiswa" onclick="openModal(this)">
+                <figcaption>Kegiatan Mahasiswa</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="myModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImg">
+        <div id="caption"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 eCampus. Semua hak cipta dilindungi.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Absensi</title>
+    <meta name="description" content="eCampus - Universitas Pelita Bangsa" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+     <header>
+    <div id="brand" style="display:flex;align-items:center;gap:12px;">
+      <!-- Tambahan: Logo di sebelah kiri -->
+      <img src="image/OIP-removebg-preview.png" alt="Logo Universitas Pelita Bangsa" style="width:50px;height:auto;">
+      <h1 style="margin:0;">Universitas Pelita Bangsa</h1>
+      <small>Enterpreneur University</small>
+    </div>
+  </header>
+
+    <nav>
+        <ul class="nav-list"> 
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="Galeri.html">Galeri</a></li>
+            <li><a href="Jadwal perkulihan.html">Jadwal Perkuliahan</a></li>
+            <li><a href="absensi.html">Absensi</a></li>
+            <li><a href="pembayaran.html">Pembayaran</a></li>
+            <li><a href="Kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="card active-class-card">
+            <small style="text-transform: uppercase; font-weight: 600; color: #6b7280;">Kelas Aktif Hari Ini</small>
+            <div class="class-info">
+                <h3>PEMROGRAMAN KOMPUTER 2</h3>
+                <p>TIF403 &middot; Wiyarno,S.Kom.,M.Kom</p>
+                <p>10:00 - 12:30 WIB &middot; Ruang A-301</p>
+                
+                <button class="btn-absen">ABSEN SEKARANG</button>
+                
+                <div class="timer-badge">
+                    Waktu Absen Tersisa: 12:45
+                </div>
+            </div>
+        </div>
+
+        <div class="card history-section">
+            <h3>Riwayat Absensi</h3>
+
+            <div class="summary-stats">
+                <div class="stat-card">
+                    Total Kehadiran
+                    <div class="stat-value" style="color: #10b981;">80%</div>
+                </div>
+                <div class="stat-card stat-izin">
+                    Izin / Sakit
+                    <div class="stat-value">2</div>
+                </div>
+                <div class="stat-card">
+                    Total Pertemuan
+                    <div class="stat-value">12</div>
+                </div>
+            </div>
+
+            <div class="filters">
+                <select>
+                    <option>Semester Ganjil 2025/2026</option>
+                    <option>Semester Genap 2024/2025</option>
+                </select>
+                <select>
+                    <option>Semua Mata Kuliah</option>
+                    <option>Pemrograman Komputer 2</option>
+                    <option>Analisa Statistik</option>
+                </select>
+            </div>
+
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th style="width: 30%;">MATA KULIAH</th>
+                        <th style="width: 25%;">JADWAL</th>
+                        <th style="width: 15%;">PERTEMUAN</th>
+                        <th style="width: 15%;">STATUS</th>
+                        <th style="width: 15%;">DOSEN</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pemrograman Komputer 2</td>
+                        <td>Senin, 10 Nov</td>
+                        <td>13</td>
+                        <td><span class="badge hadir">HADIR</span></td>
+                        <td>Wiyarno,S.Kom.,M.Kom</td>
+                    </tr>
+                    <tr>
+                        <td>Analisa Statistik</td>
+                        <td>Selasa, 11 Nov</td>
+                        <td>13</td>
+                        <td><span class="badge sakit">SAKIT</span></td>
+                        <td>Dr. RAHMAT HIDAYAT, S.PD., M.M.</td>
+                    </tr>
+                    <tr>
+                        <td>Etika Bisnis</td>
+                        <td>Senin, 3 Nov</td>
+                        <td>12</td>
+                        <td><span class="badge izin">IZIN</span></td>
+                        <td>Alan Suryananta Hendrawan, S.E.,MM</td>
+                    </tr>
+                    <tr>
+                        <td>Kepemimpinan 1</td>
+                        <td>Kamis, 6 Nov</td>
+                        <td>10</td>
+                        <td><span class="badge alpha">HADIR</span></td>
+                        <td>Ahmad Aguswin, S.T., M.M.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 eCampus. Semua hak cipta dilindungi.</p>
+    </footer>
+</body>
+</html>

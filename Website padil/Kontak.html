@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontak | Universitas Pelita Bangsa</title>
+    <meta name="description" content="eCampus - Universitas Pelita Bangsa" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div id="brand" style="display:flex;align-items:center;gap:12px;">
+            <img src="image/OIP-removebg-preview.png" alt="Logo Universitas Pelita Bangsa" style="width:50px;height:auto;">
+            <h1 style="margin:0;">Universitas Pelita Bangsa</h1>
+            <small>Enterpreneur University</small>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-list"> 
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="Galeri.html">Galeri</a></li>
+            <li><a href="Jadwal perkulihan.html">Jadwal Perkuliahan</a></li>
+            <li><a href="absensi.html">Absensi</a></li>
+            <li><a href="pembayaran.html">Pembayaran</a></li>
+            <li><a href="Kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content container">
+        
+        <section class="card contact-intro">
+            <h1 class="section-title">Kontak</h1>
+            <p>Hubungi kami jika Anda membutuhkan bantuan atau informasi lebih lanjut.</p>
+        </section>
+
+        <section class="card form-section">
+            <h2 class="subsection-title">Formulir Pesan</h2>
+            <form action="#" method="post" class="contact-form">
+                
+                <div class="form-row form-input-row">
+                    <div class="form-group name-group">
+                        <label for="nama">Nama :</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+                    </div>
+                    
+                    <div class="form-group email-group">
+                        <label for="email">Email :</label>
+                        <input type="email" id="email" name="email" placeholder="Masukkan email Anda">
+                    </div>
+
+                    <div class="form-group subjek-group">
+                        <label for="subjek">Subjek :</label>
+                        <input type="text" id="subjek" name="subjek" placeholder="Judul pesan">
+                    </div>
+                </div>
+
+                <div class="form-row form-message-row">
+                    <div class="form-group message-group">
+                        <label for="pesan">Pesan :</label>
+                        <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan di sini"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-kirim">Kirim Pesan</button>
+                </div>
+                
+            </form>
+        </section>
+        
+        <section class="card contact-info-section">
+            <h2 class="subsection-title">Informasi Kontak</h2>
+            <p>
+                Email Admin: 
+                <span class="info-detail">admin@ecampus.id</span>
+            </p>
+            <p>
+                No. Telepon: 
+                <span class="info-detail">(021) 28518181</span>
+            </p>
+            <p>
+                Alamat Kantor: 
+                <span class="info-detail">Jl. Inspeksi Kalimalang No.9, Cibatu, Cikarang Sel, Kabupaten Bekasi, Jawa Barat 17530</span>
+            </p>
+        </section>
+        
+    </main>
+    <footer>
+        <p>&copy; 2025 eCampus. Semua hak cipta dilindungi.</p>
+    </footer>
+</body>
+</html>

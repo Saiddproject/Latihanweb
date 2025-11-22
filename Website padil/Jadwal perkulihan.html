@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jadwal Kuliah</title>
+    <meta name="description" content="eCampus - Universitas Pelita Bangsa" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div id="brand" style="display:flex;align-items:center;gap:12px;">
+            <img src="image/OIP-removebg-preview.png" alt="Logo Universitas Pelita Bangsa" style="width:50px;height:auto;">
+            <h1 style="margin:0;">Universitas Pelita Bangsa</h1>
+            <small>Enterpreneur University</small>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-list"> 
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="Galeri.html">Galeri</a></li>
+            <li><a href="Jadwal perkulihan.html">Jadwal Perkuliahan</a></li>
+            <li><a href="absensi.html">Absensi</a></li>
+            <li><a href="pembayaran.html">Pembayaran</a></li>
+            <li><a href="Kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-container">
+        <div class="controls">
+            <label class="btn-toggle-semester">
+                <input type="checkbox" />
+                Pilihkan Semester
+            </label>
+            <div class="radio-group">
+                <label><input type="radio" name="view" checked /> Tampilan Tabel</label>
+            </div>
+            <div class="search-box">
+                <input type="search" placeholder="Search" />
+            </div>
+        </div>
+
+        <div class="main-content">
+            <section class="table-container">
+                <h2>Jadwal Mata Kuliah</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>HARI</th>
+                            <th>MATA KULIAH</th>
+                            <th>SKS</th>
+                            <th>DOSEN PENGAMPU</th>
+                            <th>WAKTU</th>
+                            <th>RUANG</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="code">Senin</td>
+                            <td>Analisa Statistik</td>
+                            <td>3 SKS</td>
+                            <td>DR. RAHMAT HIDAYAT S.PD., M.M</td>
+                            <td class="center">18:30 - 20:00</td>
+                            <td class="center">320<span class="icon-info" title="Info"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="code">Selasa</td>
+                            <td>Pemograman Komputer</td>
+                            <td>3 SKS</td>
+                            <td>Wiyarno S.kom., M.kom</td>
+                            <td class="center">20:00 - 21:00</td>
+                            <td class="center">328<span class="icon-info" title="Lokasi"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="code">Rabu</td>
+                            <td>Pemikiran Desain</td>
+                            <td>2 SKS</td>
+                            <td>Mukharom</td>
+                            <td class="center">20:00 - 21:00</td>
+                            <td class="center">320<span class="icon-info" title="Dosen"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="code">Kamis</td>
+                            <td>Kepemimpinan</td>
+                            <td>3 SKS</td>
+                            <td>Ahmad Aguswin, S.T., M.M</td>
+                            <td class="center">20:00 - 21:00</td>
+                            <td class="center">320<span class="icon-info" title="Dosen"></span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <aside class="quick-info">
+                <h3>Nama Mahasiswa: BRIELLA</h3>
+                <div class="total-sks">11 SKS</div>
+                <p>Total Beban SKS</p>
+                <p>Dosen PA: Fachrial Banyu Asmoro, S.E., M.M</p>
+            </aside>
+        </div> 
+        <div id="kalenderModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1" aria-hidden="true">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span id="modalTitle">Kalender Akademik 2024/2025</span>
+                    <button class="modal-close" aria-label="Tutup Kalender Akademik">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <table class="calendar" aria-describedby="modalTitle">
+                        <thead>
+                            <tr>
+                                <th>Minggu</th>
+                                <th>Senin</th>
+                                <th>Selasa</th>
+                                <th>Rabu</th>
+                                <th>Kamis</th>
+                                <th>Jumat</th>
+                                <th>Sabtu</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td data-title="Hari Libur: Tahun Baru Islam" class="event">1</td>
+                                <td>2</td>
+                                <td>3</td>
+                                <td>4</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>7</td>
+                                <td>8</td>
+                                <td data-title="Mulai Kuliah Semester" class="event">9</td>
+                                <td>10</td>
+                                <td>11</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>13</td>
+                                <td>14</td>
+                                <td>15</td>
+                                <td>16</td>
+                                <td>17</td>
+                                <td>18</td>
+                                <td>19</td>
+                            </tr>
+                            <tr>
+                                <td>20</td>
+                                <td>21</td>
+                                <td>22</td>
+                                <td>23</td>
+                                <td>24</td>
+                                <td>25</td>
+                                <td data-title="Ujian Tengah Semester" class="event">26</td>
+                            </tr>
+                            <tr>
+                                <td>27</td>
+                                <td>28</td>
+                                <td>29</td>
+                                <td>30</td>
+                                <td>31</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="modal-note">* Klik ikon kalender untuk melihat keterangan event.</p>
+                </div>
+            </div>
+        </div>
+        </div> 
+    <footer>
+        <p>&copy; 2025 eCampus. Semua hak cipta dilindungi.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pembayaran</title>
+    <meta name="description" content="eCampus - Universitas Pelita Bangsa" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+     <header>
+    <div id="brand" style="display:flex;align-items:center;gap:12px;">
+      <!-- Tambahan: Logo di sebelah kiri -->
+      <img src="image/OIP-removebg-preview.png" alt="Logo Universitas Pelita Bangsa" style="width:50px;height:auto;">
+      <h1 style="margin:0;">Universitas Pelita Bangsa</h1>
+      <small>Enterpreneur University</small>
+    </div>
+  </header>
+
+    <nav>
+        <ul class="nav-list"> 
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="Galeri.html">Galeri</a></li>
+            <li><a href="Jadwal perkulihan.html">Jadwal Perkuliahan</a></li>
+            <li><a href="absensi.html">Absensi</a></li>
+            <li><a href="pembayaran.html">Pembayaran</a></li>
+            <li><a href="Kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="main-grid">
+            <div class="profile-card">
+                <img src="image/PT.jpg" alt="foto" />
+                <div class="profile-name">BRIELLA</div>
+                <div class="profile-nim">NIM 152410007</div>
+                <button class="btn" onclick="openModal()">Cetak Bukti Bayar</button>
+                <a href="surat-bebas.html" class="btn btn-outline" target="_blank">Surat Bebas Tunggakan</a>
+                <div class="status">STATUS: BELUM LUNAS</div>
+            </div>
+
+            <div class="summary-cards">
+                <div class="summary-row">
+                    <a class="summary-card" href="total-tagihan.html" target="_blank">
+                        <h3>Total Tagihan</h3>
+                        <div class="nominal">Rp 10.750.000</div>
+                        <div class="progress-bar"><div class="progress-fill"></div></div>
+                    </a>
+
+                    <a class="summary-card" href="sisa-tagihan.html" target="_blank">
+                        <h3>Sisa Tagihan</h3>
+                        <div class="nominal orange">Rp 2.050.000</div>
+                    </a>
+                </div>
+
+                <h3 style="margin-bottom: 10px">Daftar Tagihan</h3>
+
+                <div class="filters">
+                    <select id="semesterSelect" class="select" onchange="filterTagihan()">
+                        <option value="">Pilih Semester</option>
+                        <option value="semester1">Semester 1</option>
+                        <option value="semester2">Semester 2</option>
+                        <option value="semester3">Semester 3</option>
+                        <option value="semester4">Semester 4</option>
+                        <option value="semester5">Semester 5</option>
+                        <option value="semester6">Semester 6</option>
+                        <option value="semester7">Semester 7</option>
+                        <option value="semester8">Semester 8</option>
+                    </select>
+                    
+                    <select id="jenisSelect" class="select" onchange="filterTagihan()">
+                        <option value="">Semua Tagihan</option>
+                        <option value="pendaftaran-ulang">Pendaftaran Ulang Mahasiswa</option>
+                        <option value="pendaftaran-calon">Pendaftaran Calon Mahasiswa</option>
+                        <option value="pendaftaran-pplk">Pendaftaran PPLK</option>
+                    </select>
+                </div>
+
+                <a href="tagihan1.html" class="tagihan-card tagihan-semester1 tagihan-pendaftaran-ulang" target="_blank">
+                    <div class="tagihan-header">
+                        <div>
+                            <b>Semester 1 (2025/2026)</b><br />
+                            <span class="tagihan-sub">Daftar Ulang Mahasiswa</span>
+                        </div>
+                        <span class="badge green">Lunas</span>
+                    </div>
+                    Tagihan: Rp 4.000.000<br />
+                    Dibayar: Rp 4.000.000
+                </a>
+
+                <a href="tagihan2.html" class="tagihan-card tagihan-semester2 tagihan-pendaftaran-ulang" target="_blank">
+                    <div class="tagihan-header">
+                        <div>
+                            <b>Semester 2 (2025/2026)</b><br />
+                            <span class="tagihan-sub">Daftar Ulang Mahasiswa</span>
+                        </div>
+                        <span class="badge green">Lunas</span>
+                    </div>
+                    Tagihan: Rp 4.000.000<br />
+                    Dibayar: Rp 4.000.000
+                </a>
+                
+                <a href="tagihan3.html" class="tagihan-card tagihan-semester3 tagihan-pendaftaran-ulang" target="_blank">
+                    <div class="tagihan-header">
+                        <div>
+                            <b>Semester 3 (2025/2026)</b><br />
+                            <span class="tagihan-sub">Daftar Ulang Mahasiswa</span>
+                        </div>
+                        <span class="badge orange-badge">Belum Lunas</span>
+                    </div>
+                    Tagihan: Rp 4.000.000<br />
+                    Dibayar: Rp 2.000.000
+                </a> 
+                
+                <a href="tagihan4.html" class="tagihan-card tagihan-semester4 tagihan-pendaftaran-ulang" target="_blank">
+                    <div class="tagihan-header">
+                        <div>
+                            <b>Semester 4 (2025/2026)</b><br />
+                            <span class="tagihan-sub">Daftar Ulang Mahasiswa</span>
+                        </div>
+                        <span class="badge orange-badge">Belum Lunas</span>
+                    </div>
+                    Tagihan: Rp 4.000.000<br />
+                    Dibayar: Rp 2.000.000
+                </a>
+                
+                <a href="tagihan5.html" class="tagihan-card tagihan-semester5 tagihan-pendaftaran-ulang" target="_blank">
+                    <div class="tagihan-header">
+                        <div>
+                            <b>Semester 5 (2025/2026)</b><br />
+                            <span class="tagihan-sub">Daftar Ulang Mahasiswa</span>
+                        </div>
+                        <span class="badge orange-badge">Belum Lunas</span>
+                    </div>
+                    Tagihan: Rp 4.000.000<br />
+                    Dibayar: Rp 2.000.000
+                </a> 
+                
+                <a href="tagihan6.html" class="tagihan-card tagihan-pendaftaran-pplk" target="_blank">
+                    <div class="tagihan-header">
+                        <div>
+                            <b>Pendaftaran PPLK</b><br />
+                            <span class="tagihan-sub">Pendaftaran PPLK</span>
+                        </div>
+                        <span class="badge orange-badge">Belum lunas</span>
+                    </div>
+                    Tagihan: Rp 1.500.000<br />
+                    Dibayar: Rp 0
+                </a>
+                
+            </div>
+        </div>
+        
+        <div id="buktiModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <h2>Bukti Pembayaran</h2>
+                <div class="bukti-detail">
+                    <p><strong>Nama:</strong> BRIELLA</p>
+                    <p><strong>NIM:</strong> 152410007</p>
+                    <p><strong>Total Tagihan:</strong> Rp 10.750.000</p>
+                    <p><strong>Sisa Tagihan:</strong> Rp 2.050.000</p>
+                    <p><strong>Status:</strong> LUNAS</p>
+                    <p><strong>Tanggal Pembayaran:</strong> 15 Oktober 2023</p>
+                    <p><strong>Metode Pembayaran:</strong> Transfer Bank</p>
+                    <p><strong>Referensi:</strong> TXN-123456789</p>
+                </div>
+                <button id="btnKembali" class="print-btn">Kembali</button>
+                <button class="print-btn" onclick="printBukti()">Cetak Bukti</button>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 eCampus. Semua hak cipta dilindungi.</p>
+    </footer>
+    
+    <script src="js/pembayaran.js"></script>
+</body>
+</html>
